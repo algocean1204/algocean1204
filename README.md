@@ -48,8 +48,8 @@
 
 | 프로젝트 | 소개 | 스택 |
 |:--|:--|:--|
-| [**Kari**](https://github.com/algocean1204/Kari-docs-helper-with-ai) | 이력서를 쓰고, 그 이력서로 기술 면접을 연습해 다시 고치는 로컬 macOS 앱 · [다운로드](https://github.com/algocean1204/Kari-docs-helper-with-ai/releases/latest) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![LLM API](https://img.shields.io/badge/LLM_API-D97757?style=flat-square&logo=claude&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) |
 | [**AlgoBlock**](https://github.com/algocean1204/AlgoBlock-coding-test-helper) | 풀이를 블록으로 나눠 스스로 찾아 가는 AI 튜터 코딩테스트 학습 앱 · [다운로드](https://github.com/algocean1204/AlgoBlock-coding-test-helper/releases/latest) | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![LLM API](https://img.shields.io/badge/LLM_API-D97757?style=flat-square&logo=claude&logoColor=white) |
+| [**Kari**](https://github.com/algocean1204/Kari-docs-helper-with-ai) | 이력서를 쓰고, 그 이력서로 기술 면접을 연습해 다시 고치는 로컬 macOS 앱 · [다운로드](https://github.com/algocean1204/Kari-docs-helper-with-ai/releases/latest) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![LLM API](https://img.shields.io/badge/LLM_API-D97757?style=flat-square&logo=claude&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) |
 
 <hr>
 
@@ -57,8 +57,8 @@
 
 | 프로젝트 | 소개 | 스택 |
 |:--|:--|:--|
-| [**Clonamic**](https://github.com/clonamic) | AI Agent에서 사용하는 하네스, 플러그인, 스킬 모음 | ![AI Agent](https://img.shields.io/badge/AI_Agent-D97757?style=flat-square&logo=claude&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) |
 | [**일과 (SW-ilgwa)**](https://github.com/algocean1204/SW-ilgwa) | 전공 PDF로 강의, 음성 수업, 모의고사를 만드는 AI 과외 플랫폼 · [서비스](https://algocean1204.github.io/SW-ilgwa/) | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logo=vllm&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![GPU Serving](https://img.shields.io/badge/GPU_Serving-76B900?style=flat-square&logo=nvidia&logoColor=white) ![Qwen3-TTS](https://img.shields.io/badge/Qwen3--TTS-615CED?style=flat-square&logo=qwen&logoColor=white) |
+| [**Clonamic**](https://github.com/clonamic) | AI Agent에서 사용하는 하네스, 플러그인, 스킬 모음 | ![AI Agent](https://img.shields.io/badge/AI_Agent-D97757?style=flat-square&logo=claude&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) |
 
 <hr>
 
