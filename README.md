@@ -1,11 +1,15 @@
-![header](https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/header.svg?v=2)
+<h1 align="center">$\bf{\large{\color{#6580DD} algocean1204 }}$</h1>
 
-<div align="center">
+## About Me
+
+### AI Platform & AX Engineer
+
+**AI 서비스와 개발 도구를 사용자의 요구에 맞게 제작하여 사용할 수 있게 만드는 개발자**
+
+설계의 깊이가 결과의 완성도를 결정한다고 생각합니다. 문제의 본질을 분석해 사용자에게 맞는 AI 파이프라인을 직접 설계하고, 구현하면서 계속 개선해 나갑니다. 그 과정에서 새로운 기술이 나오면 바로 써 보고, 비판적으로 평가한 뒤 내부 로직까지 분석해 필요한 부분을 프로젝트에 녹여 발전시킵니다. AI가 만든 결과는 직접 검증해 책임질 수 있는 결과로 만듭니다.
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:algocean1204@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/algocean1204)
-
-</div>
 
 <hr>
 
@@ -39,11 +43,12 @@
 
 <hr>
 
-## About Me
+## Open Source
 
-**AI 서비스와 개발 도구를 사용자의 요구에 맞게 제작하여 사용할 수 있게 만드는 개발자**
-
-설계의 깊이가 결과의 완성도를 결정한다고 생각합니다. 문제의 본질을 분석해 사용자에게 맞는 AI 파이프라인을 직접 설계하고, 구현하면서 계속 개선해 나갑니다. 그 과정에서 새로운 기술이 나오면 바로 써 보고, 비판적으로 평가한 뒤 내부 로직까지 분석해 필요한 부분을 프로젝트에 녹여 발전시킵니다. AI가 만든 결과는 직접 검증해 책임질 수 있는 결과로 만듭니다.
+| 프로젝트 | 소개 | 스택 |
+|:--|:--|:--|
+| [**Kari**](https://github.com/algocean1204/Kari-docs-helper-with-ai) | 이력서를 쓰고, 그 이력서로 기술 면접을 연습해 다시 고치는 로컬 macOS 앱 · [다운로드](https://github.com/algocean1204/Kari-docs-helper-with-ai/releases/latest) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![LLM API](https://img.shields.io/badge/LLM_API-D97757?style=flat-square&logo=claude&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) |
+| [**AlgoBlock**](https://github.com/algocean1204/AlgoBlock-coding-test-helper) | 풀이를 블록으로 나눠 스스로 찾아 가는 AI 튜터 코딩테스트 학습 앱 · [다운로드](https://github.com/algocean1204/AlgoBlock-coding-test-helper/releases/latest) | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![LLM API](https://img.shields.io/badge/LLM_API-D97757?style=flat-square&logo=claude&logoColor=white) |
 
 <hr>
 
