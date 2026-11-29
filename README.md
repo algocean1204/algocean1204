@@ -1,17 +1,19 @@
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-about-me.svg?v=1" alt="About Me" width="110">
+## About Me
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-role.svg?v=1" alt="AI Platform &amp; AX Engineer" width="241">
+### AI Platform & AX Engineer
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/about-intro.svg?v=1" alt="AI 서비스와 개발 도구를 사용자의 요구에 맞게 제작하여 사용할 수 있게 만드는 개발자 설계의 깊이가 결과의 완성도를 결정한다고 생각합니다. 문제의 본질을 분석해 사용자에게 맞는 AI 파이프라인을 직접 설계하고, 구현하면서 계속 개선해 나갑니다. 그 과정에서 새로운 기술이 나오면 바로 써 보고, 비판적으로 평가한 뒤 내부 로직까지 분석해 필요한 부분을 프로젝트에 녹여 발전시킵니다. AI가 만든 결과는 직접 검증해 책임질 수 있는 결과로 만듭니다." width="832">
+**AI 서비스와 개발 도구를 사용자의 요구에 맞게 제작하여 사용할 수 있게 만드는 개발자**
+
+설계의 깊이가 결과의 완성도를 결정한다고 생각합니다. 문제의 본질을 분석해 사용자에게 맞는 AI 파이프라인을 직접 설계하고, 구현하면서 계속 개선해 나갑니다. 그 과정에서 새로운 기술이 나오면 바로 써 보고, 비판적으로 평가한 뒤 내부 로직까지 분석해 필요한 부분을 프로젝트에 녹여 발전시킵니다. AI가 만든 결과는 직접 검증해 책임질 수 있는 결과로 만듭니다.
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:algocean1204@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/algocean1204)
 
 <hr>
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-tech-stack.svg?v=1" alt="Tech Stack" width="127">
+## Tech Stack
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-strong.svg?v=1" alt="Strong" width="65">
+### Strong
 
 ![AI Agent](https://img.shields.io/badge/AI_Agent-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Multi-Agent Orchestration](https://img.shields.io/badge/Multi--Agent_Orchestration-1C3C3C?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHJlY3QgeD0iMS41IiB5PSI5IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS41Ii8+PHJlY3QgeD0iMTYuNSIgeT0iMi41IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS41Ii8+PHJlY3QgeD0iMTYuNSIgeT0iMTUuNSIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEuNSIvPjxwYXRoIGQ9Ik03LjUgMTJoNC41TTEyIDEyVjUuNWg0LjVNMTIgMTJ2Ni41aDQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==)
@@ -24,7 +26,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-knowledgeable.svg?v=1" alt="Knowledgeable" width="146">
+### Knowledgeable
 
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-000000?style=for-the-badge)
 ![LoRA SFT](https://img.shields.io/badge/LoRA_SFT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
@@ -32,7 +34,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-ai-tools.svg?v=1" alt="AI Tools" width="78">
+### AI Tools
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIxLjUiIHk9IjMiIHdpZHRoPSIyMSIgaGVpZ2h0PSIxOCIgcng9IjMiLz48cGF0aCBkPSJNNiA5bDQgMy00IDMiLz48cGF0aCBkPSJNMTIuNSAxNmg1Ii8+PC9zdmc+Cg==)
@@ -43,7 +45,7 @@
 
 <hr>
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-open-source.svg?v=1" alt="Open Source" width="147">
+## Open Source
 
 | 프로젝트 | 소개 | 스택 |
 |:--|:--|:--|
@@ -52,7 +54,7 @@
 
 <hr>
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-core.svg?v=1" alt="Core" width="56">
+## Core
 
 | 프로젝트 | 소개 | 스택 |
 |:--|:--|:--|
@@ -61,7 +63,7 @@
 
 <hr>
 
-<img src="https://raw.githubusercontent.com/algocean1204/algocean1204/main/assets/text/h-etc.svg?v=1" alt="Etc." width="45">
+## Etc.
 
 | 프로젝트 | 소개 |
 |:--|:--|
